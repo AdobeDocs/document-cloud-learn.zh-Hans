@@ -33,7 +33,7 @@ ht-degree: 0%
 
 高效地收集所有员工对策略协议、策略更新等的签名。 了解如何创建无需打印或邮寄任何内容即可完成&#x200B;**和**&#x200B;签名的在线Web表单。
 
->[!VIDEO](https://video.tv.adobe.com/v/33979?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506314?captions=chi_hans&quality=12&learn=on&hidetitle=true)
 
 选择以下载或打开政策协议的分步PDF方法。
 
