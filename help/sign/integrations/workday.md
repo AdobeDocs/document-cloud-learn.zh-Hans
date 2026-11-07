@@ -38,4 +38,4 @@ ht-degree: 0%
 
 使用适用于Workday的Acrobat Sign，可简化您的签名工作流程并使您的团队工作效率更高。 在本视频教程中，了解如何将Acrobat Sign配置为直接在Workday中工作，以便无缝管理您的所有HR文书。
 
->[!VIDEO](https://video.tv.adobe.com/v/39372?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506341?captions=chi_hans&quality=12&learn=on&hidetitle=true)
