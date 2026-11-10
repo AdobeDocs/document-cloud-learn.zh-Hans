@@ -24,9 +24,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 99800d36a3515a93bff9867ace5d0f64505c5efd
+source-git-commit: f4a2ca705da9c9662c925702fd41d4f5fc494785
 workflow-type: tm+mt
-source-wordcount: '583'
+source-wordcount: '607'
 ht-degree: 22%
 ---
 # 快速入门概述
@@ -36,6 +36,10 @@ ht-degree: 22%
 ## 新增功能
 
 >[!BEGINTABS]
+
+>[!TAB 发送前编辑文档和模板]
+
+了解如何[在直接在Acrobat Sign中发送之前](edit.md)编辑文本、图像和模板。
 
 >[!TAB 何时使用“创建副本”]
 
@@ -48,10 +52,6 @@ ht-degree: 22%
 >[!TAB 管理和跟踪协议]
 
 了解如何[管理和跟踪发送以供签名的协议](../sign-beginner-tutorials/manage-and-track.md)。
-
->[!TAB 对文档进行电子签名]
-
-了解如何[签署](../sign-beginner-tutorials/electronically-sign-a-document.md)通过Acrobat Sign发送给您的文档。
 
 >[!ENDTABS]
 
@@ -183,6 +183,31 @@ ht-degree: 22%
     了解如何使用创建副本来复制任何现有协议
     <br>
     </td>
+    <td>
+     <a href="edit.md">
+      <img alt="发送前编辑文档和模板" src="../assets/edit.png" />
+    </a>
+    <div>
+    <a href="edit.md"><strong>发送前编辑文档和模板</strong></a>
+    </div>
+    了解如何在发送前编辑文本、图像和模板
+    <br>
+    </td>
+     <td>
+    <img alt="间隔物" src="../assets/Grayspacer.png" />
+    <div>
+    <br>
+  </td>
+  <td>
+    <img alt="间隔物" src="../assets/Grayspacer.png" />
+    <div>
+    <br>
+  </td>
+  <td>
+    <img alt="间隔物" src="../assets/Grayspacer.png" />
+    <div>
+    <br>
+  </td>
 </tr>
 </table>
 
