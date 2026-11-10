@@ -24,9 +24,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f4a2ca705da9c9662c925702fd41d4f5fc494785
+source-git-commit: 8bff0f338f32aec1065ec258e1507078631600dd
 workflow-type: tm+mt
-source-wordcount: '607'
+source-wordcount: '593'
 ht-degree: 22%
 ---
 # 快速入门概述
@@ -48,10 +48,6 @@ ht-degree: 22%
 >[!TAB 发送后修改文档]
 
 了解如何[修改已发送以供签名的文档](../sign-beginner-tutorials/manage-and-track.md)。
-
->[!TAB 管理和跟踪协议]
-
-了解如何[管理和跟踪发送以供签名的协议](../sign-beginner-tutorials/manage-and-track.md)。
 
 >[!ENDTABS]
 
@@ -183,6 +179,8 @@ ht-degree: 22%
     了解如何使用创建副本来复制任何现有协议
     <br>
     </td>
+  </tr>
+  <tr>
     <td>
      <a href="edit.md">
       <img alt="发送前编辑文档和模板" src="../assets/edit.png" />
