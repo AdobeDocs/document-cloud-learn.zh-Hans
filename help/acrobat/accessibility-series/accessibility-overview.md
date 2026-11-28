@@ -30,7 +30,7 @@ ht-degree: 0%
 
 # 辅助功能系列概述
 
-了解有关如何提供可访问的PDF文件的所有信息。 系列中的Tutorials涵盖从标记到使用表单的基础知识。 此系列现在可以在Experience League时以[课程格式](https://experienceleague.adobe.com/en/courses/acr-pdf-accessibility-essentials)提供。
+了解有关如何提供可访问的PDF文件的所有信息。 系列中的Tutorials涵盖从标记到使用表单的基础知识。 此系列现在可以在Experience League时以[课程格式](https://experienceleague.adobe.com/zh-hans/courses/acr-pdf-accessibility-essentials)提供。
 
 ## 新增功能
 
