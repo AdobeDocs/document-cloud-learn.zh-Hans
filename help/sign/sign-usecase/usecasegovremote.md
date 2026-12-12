@@ -30,7 +30,7 @@ ht-degree: 0%
 
 同时使用电子签名和Web会议，以减少申请和获得法官授权证所需的时间。
 
->[!VIDEO](https://video.tv.adobe.com/v/33813?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509547?captions=chi_hans&quality=12&learn=on&hidetitle=true)
 
 选择以下载或打开远程担保申请的分步PDF方法。
 

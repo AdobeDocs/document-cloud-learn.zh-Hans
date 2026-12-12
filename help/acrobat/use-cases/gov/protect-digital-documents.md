@@ -19,6 +19,6 @@ ht-degree: 10%
 
 ## 提示#3 - Protect数字文档(1:23)
 
->[!VIDEO](https://video.tv.adobe.com/v/34510?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509529?captions=chi_hans&quality=12&learn=on&hidetitle=true)
 
 [转到提示#4 — 使用表单和签名](work-with-forms-and-signatures.md)

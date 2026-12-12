@@ -17,4 +17,4 @@ ht-degree: 0%
 
 了解如何获取和使用Acrobat及其配套移动应用程序中的工具，以便随时随地工作。
 
->[!VIDEO](https://video.tv.adobe.com/v/34200?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509691?captions=chi_hans&quality=12&learn=on&hidetitle=true)
