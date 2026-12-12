@@ -19,6 +19,6 @@ ht-degree: 0%
 
 ## 提示#1 — 获取工具(2:59)
 
->[!VIDEO](https://video.tv.adobe.com/v/34290?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509637?captions=chi_hans&quality=12&learn=on&hidetitle=true)
 
 [转到提示#2 — 协作处理文档](collaborate-on-documents.md)

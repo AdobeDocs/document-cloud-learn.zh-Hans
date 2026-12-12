@@ -20,4 +20,4 @@ ht-degree: 0%
 
 ## 提示#5 — 在移动设备(1:43)上扫描和编辑
 
->[!VIDEO](https://video.tv.adobe.com/v/34511?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509500?captions=chi_hans&quality=12&learn=on&hidetitle=true)

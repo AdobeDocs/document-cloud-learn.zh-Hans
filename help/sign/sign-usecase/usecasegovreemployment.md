@@ -16,7 +16,7 @@ ht-degree: 0%
 
 帮助市民获得所需的帮助，而无需排队等待数天即可上线的全数字申请表。 了解如何创建无需打印或邮寄任何内容即可完成&#x200B;**和**&#x200B;签名的在线Web表单。
 
->[!VIDEO](https://video.tv.adobe.com/v/33809?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509565?captions=chi_hans&quality=12&learn=on&hidetitle=true)
 
 选择以下载或打开再就业协助的分步PDF方法。
 

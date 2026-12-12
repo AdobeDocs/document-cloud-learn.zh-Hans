@@ -20,6 +20,6 @@ ht-degree: 0%
 
 ## 提示#2 — 文档协作(2:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34509?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509506?captions=chi_hans&quality=12&learn=on&hidetitle=true)
 
 [转到提示#3 — 保护数字文档](protect-digital-documents.md)

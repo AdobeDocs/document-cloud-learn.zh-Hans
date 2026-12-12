@@ -19,6 +19,6 @@ ht-degree: 7%
 
 ## 提示#4 — 使用表单和签名(7:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34512?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509619?captions=chi_hans&quality=12&learn=on&hidetitle=true)
 
 [转到提示#5 — 在移动设备上扫描和编辑](scan-and-edit-on-mobile.md)

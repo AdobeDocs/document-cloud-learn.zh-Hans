@@ -16,7 +16,7 @@ ht-degree: 0%
 
 使用合规的数字工作流程快速取代纸面处理，辅以审核报告。 了解如何使用Acrobat Sign的“工作流程Designer”工具来帮助简化整个流程。
 
->[!VIDEO](https://video.tv.adobe.com/v/33811?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509646?captions=chi_hans&quality=12&learn=on&hidetitle=true)
 
 选择以下载或打开合同和申请表单的分步PDF处方。
 
