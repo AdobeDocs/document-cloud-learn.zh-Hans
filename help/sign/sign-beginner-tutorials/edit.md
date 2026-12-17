@@ -17,4 +17,4 @@ ht-degree: 0%
 >
 >文档编辑必须由您的管理员启用，更多详细信息可在[此处](https://helpx.adobe.com/cn/sign/web/settings-configuration/send-settings/edit-agreement.html)获得。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508107?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508115?captions=chi_hans&quality=12&learn=on&hidetitle=true)
